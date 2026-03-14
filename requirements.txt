@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+torch
+transformers
+scikit-learn
+pandas
+numpy
+scipy
+faker
+onnxruntime
+optimum
+pytest
+shap
